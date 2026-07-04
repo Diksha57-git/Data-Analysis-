@@ -1,27 +1,16 @@
-# Mean-Variance-Standard Deviation Calculator
+# Data Analysis Collection
 
-This is a Python-based data analysis project created as part of the freeCodeCamp Data Analysis with Python certification. 
+This repository is a growing collection of Python-based data analysis programs and automation modules.
 
-The program takes a list of nine numbers, converts it into a 3x3 matrix, and calculates key statistical metrics.
+---
 
-## What the Program Does
+## 🚀 Projects Included
 
-The module processes the data and outputs a dictionary containing the following metrics:
-* **Mean** (Average)
-* **Variance**
-* **Standard Deviation**
-* **Maximum Value**
-* **Minimum Value**
-* **Sum**
+### 1. Mean-Variance-Standard Deviation Calculator
+Created as part of the freeCodeCamp Data Analysis with Python certification. 
 
-Each metric is calculated across three distinct dimensions of the data:
-1. **Axis 0:** Along the columns
-2. **Axis 1:** Along the rows
-3. **Flattened:** Across the entire 3x3 grid
+* **Purpose:** Takes a flat list of exactly nine numbers and reshapes it into a 3x3 matrix.
+* **Calculations:** Computes the Mean, Variance, Standard Deviation, Max, Min, and Sum along the columns (axis 0), rows (axis 1), and across the flattened matrix.
+* **Validation:** Includes strict input verification that triggers a custom `ValueError` if the data structure is invalid.
+* **Core Stack:** Python 3, NumPy.
 
-### Error Handling
-The program includes built-in validation. If a list containing fewer or more than exactly 9 elements is passed into the function, it automatically raises a `ValueError`.
-
-## Technologies Used
-* **Python 3**
-* **NumPy** (for optimized multi-dimensional array operations)
