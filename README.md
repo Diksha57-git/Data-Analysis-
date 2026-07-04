@@ -14,3 +14,9 @@ Created as part of the freeCodeCamp Data Analysis with Python certification.
 * **Validation:** Includes strict input verification that triggers a custom `ValueError` if the data structure is invalid.
 * **Core Stack:** Python 3, NumPy.
 
+### 2. Airbnb Marketplace Data Cleaning
+A standalone personal project focused on messy data preparation and exploratory analysis workflow.
+
+* **Purpose:** Cleans, reformats, and normalizes a raw dataset of rental listings to make it production-ready.
+* **Operations:** Standardizes unstructured data types, filters string inconsistencies, removes duplication profiles, and applies programmatic imputation to resolve missing price fields.
+* **Core Stack:** Python 3, Pandas, Google Colab notebooks.
