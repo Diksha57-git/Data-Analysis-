@@ -20,3 +20,10 @@ A standalone personal project focused on messy data preparation and exploratory 
 * **Purpose:** Cleans, reformats, and normalizes a raw dataset of rental listings to make it production-ready.
 * **Operations:** Standardizes unstructured data types, filters string inconsistencies, removes duplication profiles, and applies programmatic imputation to resolve missing price fields.
 * **Core Stack:** Python 3, Pandas, Google Colab notebooks.
+
+### 3. Demographic Data Analyzer
+Created as part of the freeCodeCamp Data Analysis with Python certification path.
+
+* **Purpose:** Extracts key demographic insights and answers socioeconomic questions from the 1994 Census database.
+* **Calculations:** Computes demographics across races, genders, education levels, and geographic locations—including percentages of high-income earners grouped by country and educational degrees.
+* **Core Stack:** Python 3, Pandas.
