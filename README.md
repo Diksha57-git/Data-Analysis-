@@ -27,3 +27,24 @@ Created as part of the freeCodeCamp Data Analysis with Python certification path
 * **Purpose:** Extracts key demographic insights and answers socioeconomic questions from the 1994 Census database.
 * **Calculations:** Computes demographics across races, genders, education levels, and geographic locations—including percentages of high-income earners grouped by country and educational degrees.
 * **Core Stack:** Python 3, Pandas.
+
+### 4. Indian Premier League (IPL) 2022 Analysis
+A data exploration project mapping metrics from the 2022 cricket season.
+
+* **Purpose:** Evaluates match trends, team performance strategies, and individual athlete statistics.
+* **Operations:** Aggregate historical match records, visualizes key match-winning factors, and maps scoring patterns across tournament stages.
+* **Core Stack:** Python 3, Pandas, Matplotlib / Seaborn.
+
+### 5. Medical Data Visualizer
+Created as part of the freeCodeCamp Data Analysis with Python certification path.
+
+* **Purpose:** Analyzes and explores health examination data to identify correlations between lifestyle habits and cardiovascular disease risk metrics.
+* **Operations:** Cleans invalid patient metrics, transforms data structures into categorical formats, and plots relational matrices using categorical charts and correlation heatmaps.
+* **Core Stack:** Python 3, Pandas, Seaborn, Matplotlib.
+
+### 6. Page View Time Series Visualizer
+Created as part of the freeCodeCamp Data Analysis with Python certification path.
+
+* **Purpose:** Visualizes a real-world dataset tracking daily page views on the freeCodeCamp.org forum over multiple years.
+* **Operations:** Employs advanced filtering to drop outlier traffic data, constructing descriptive line graphs, yearly/monthly bar charts, and box plots to show growth trends and seasonal variation.
+* **Core Stack:** Python 3, Pandas, Matplotlib, Seaborn.  
