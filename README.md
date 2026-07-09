@@ -47,4 +47,14 @@ Created as part of the freeCodeCamp Data Analysis with Python certification path
 
 * **Purpose:** Visualizes a real-world dataset tracking daily page views on the freeCodeCamp.org forum over multiple years.
 * **Operations:** Employs advanced filtering to drop outlier traffic data, constructing descriptive line graphs, yearly/monthly bar charts, and box plots to show growth trends and seasonal variation.
-* **Core Stack:** Python 3, Pandas, Matplotlib, Seaborn.  
+* **Core Stack:** Python 3, Pandas, Matplotlib, Seaborn.
+
+### 7. Sea Level Predictor
+
+Created as part of the freeCodeCamp Data Analysis with Python certification path.
+
+* **Purpose:** Analyzes historical global sea level data to study long-term trends and forecast future sea level rise.
+
+* **Operations:** Uses linear regression to fit trend lines on the complete dataset and on data from the year 2000 onward, extending both predictions through 2050. Visualizes the results using scatter plots and regression lines.
+
+* **Core Stack:** Python 3, Pandas, NumPy, Matplotlib, SciPy.  
